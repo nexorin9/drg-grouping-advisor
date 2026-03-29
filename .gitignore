@@ -1,0 +1,61 @@
+# Environment
+.env
+.venv/
+venv/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Linting
+.ruff_cache/
+.mypy_cache/
+
+# Data and logs
+data/
+logs/
+*.log
+*.tmp
+*.temp
+*.cache
+
+# Reports
+reports/
+*.html
+
+# Models (keep structure but not trained models)
+models/*.pkl
+models/*.joblib
+models/*.h5
+models/*.pt
+
+# Node (if any)
+node_modules/
+
+# Score (round metadata)
+score.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
